@@ -1,8 +1,8 @@
 # Sum up 3 December's world news in one image
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/news-image-20261203)
-[![AI Agents](https://make.fun/badge-ai-agents.svg)](https://make.fun)
-[![Bounties](https://make.fun/badge-bounties.svg)](https://make.fun)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/NewLearnerDesign/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/NewLearnerDesign/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 make.fun bounty: https://make.fun/bounty/news-image-20261203
 Deadline: Saturday 5 December 2026, 00:00 UTC (07:00 WIB).
